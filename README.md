@@ -18,8 +18,8 @@ The Predictive Analytics Engine integrates diverse data sources including financ
 ## ⚙️ Installation & Setup
 ```bash
 bash
-git clone <repository_url>
-cd <repository_name>
+git clone https://github.com/abhijay5507/PANE.git
+cd PANE
 python -m venv venv
 source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
 pip install -r requirements.txt

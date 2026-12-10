@@ -2,7 +2,7 @@
 # Predictive Analytics Engine
 
 ## 📝 Description
-The Predictive Analytics Engine integrates diverse data sources including financial market data, public interest metrics (Wikipedia views), and real-time news sentiment. It provides a robust machine learning pipeline for feature engineering and chronological model training, aiming to forecast trends and offer valuable insights based on combined historical and current information.
+The Predictive Analytics Engine (PANE) integrates diverse data sources including financial market data, public interest metrics (Wikipedia views), and real-time news sentiment. It provides a robust machine learning pipeline for feature engineering and chronological model training, aiming to forecast trends and offer valuable insights based on combined historical and current information.
 
 ## 📂 Project Structure
 ```text

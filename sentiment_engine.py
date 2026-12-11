@@ -1,8 +1,8 @@
 import xml.etree.ElementTree as ET
 from urllib.parse import quote_plus
-from datetime import datetime
-import requests
+
 import nltk
+import requests
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 
 try:
@@ -33,7 +33,7 @@ def fetch_news_headlines(query: str, max_results: int) -> list[dict]:
                 })
         return articles
 
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         print(f"Error fetching news for {query}: {e}")
         return []
 

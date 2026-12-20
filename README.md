@@ -1,6 +1,6 @@
 # 📈 PANE-Predictive Analytics Engine
 
-**PANE** is an end-to-end machine learning and market intelligence application built with Python and Streamlit. It combines historical equity market data, public-attention metrics from Wikipedia, and real-time news sentiment analysis into a leakage-free, chronological forecasting pipeline.
+**PANE** is an end-to-end machine learning and market intelligence application built with Python and Streamlit. It combines historical equity market data, public-attention metrics from Wikipedia, and real-time news sentiment analysis into a leakage-free, chronological forecasing pipeline.
 
 > [!NOTE]
 > This project is intended for educational and research purposes only and does **not** constitute financial or investment advice.

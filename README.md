@@ -22,7 +22,7 @@ Financial time-series models often suffer from **temporal data leakage** when fu
    - The dataset is split strictly in time order (default `80%` earliest records for training, `20%` most recent records for out-of-sample testing) using a `RandomForestRegressor` (`n_estimators=100`, `random_state=42`).
    - Evaluated using **RMSE** (Root Mean Squared Error) and **MAPE** (Mean Absolute Percentage Error).
 4. **Presenting interactive diagnostics** (`app.py`):
-   - A tabbed Streamlit dashboard with quick presets, configurable split/news parameters, interactive Plotly charts, feature importance analysis, headline-level sentiment scoring, and CSV exports.
+   - A tabbed Streamlit dashboard with quick presets, configurable split/news parameters, interactive Plotly charts, feature importance , headline-level sentiment scoring, and CSV exports.
 
 ---
 
